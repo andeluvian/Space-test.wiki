@@ -1,0 +1,1 @@
+This is a section to describe cameras and displays
