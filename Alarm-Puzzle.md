@@ -35,7 +35,7 @@ To create your own puzzle follow these steps
    1. To turn on / off objects on delay add them to the delay list. (this is for objects that you don't want to instantly turn on, if you want to add a small delay for some reason)
    1. To activate / disable add them to the list (activate/disable list will simply remove hitbox, this is to prevent players to interact with old puzzles that have been solved)
 5. Deploy puzzle into the game world.
-5. Deploy puzzle into the game world.
+
 
 
 ### Screenshots
