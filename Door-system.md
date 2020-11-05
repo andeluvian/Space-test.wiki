@@ -1,53 +1,60 @@
 # Door system
 This is where I tell you all about the Door system.
 
-## Dependency
-A cryptographic puzzle is a self-contained game from the main game. That said it is not depending on any external components to work.
-It can work on its own as a standalone game.
+## Description
+Doors and switches in the escape room game work in a very simple way, there is a gameobject that will act as a switch and when the player interacts with it the switch will trigger a animation that is attached to door gameobject
 
 ### Contents
-**Prefab status**: None
+**Prefab status**: Partially
 
 **Development Status**: Ready to use
 
-* Cryptographic puzzle script
-* Puzzle script
-* Puzzle controller script
-* UI Canvas
-* Cryptographic puzzle game object
-* Puzzle camera
+* Door gameobject
+* Switch gameobject
+* Door animation and states
+* Switch script
+* Door script
+
 
 ### Requirements
 To add this minigame to a game it will require:
 
-* A canvas to hold all the UI components of the game.
-* A camera to project the puzzle.
-* Puzzle system (controller and puzzle script)
+* A gameobject to be the door
+* A gameobject to be the switch
+* Door script 
 * Interaction system
-* A game object to be used as a trigger
+* Switch script
 
 ### How to use
 To create your own puzzle follow these steps
 
-1. Create a game object in your game.
-2. Add the following scripts puzzle, puzzle controller, intractable.
-   1. Change the tag of the object to interactive objects
-3. Create a UI canvas to host the UI elements required for the puzzle.
-   1. Create as many Single letter Text blocks as there are letters in your cyphered word
-   1. For each of these letters create a single letter input field 
-   1. Create the entire alphabet using single letters in text fields.
-   1. Attach a game object as a parent object to the canvases that will hold your scripts
-   1. Change the tag of the object to interactive objects
-4. Add the puzzle object (parent) to the puzzle script and puzzle controller
-   1. Change the win mechanic and puzzle hierarchy
-   1. Modify checks of previous puzzle
-5. Deploy puzzle into the game world.
+1. Create a gameobject in your game to be a door.
+   1. Attach door controller
+2. Create a gameobject in your game to be a switch
+   1. Attach switch script
+       1. Change active and inactive materials for switch
+   1. Attach door controller script
+   1. Attach interactable script
+   1. Change tag to interactiveobject
+3. Create animationset for door
+   1. Create bool trigger for animations
+4. Deploy puzzle into the game world.
 
 
 ### Screenshots
+* Switch object Unity editor view.
+
+![switch](https://i.ibb.co/SVF9sdq/switch.png)
+
+* Door object Unity editor view.
+
+![ddd](https://i.ibb.co/D76D8mr/doorview.png)
+
+* Door animation view
+
+![aa](https://i.ibb.co/ZdCZvpR/dooranimation.png)
 
 ### Future updates
 
-* The current game is not so user-friendly, in the future this puzzle will be created as a prefab and all components as well so the designer and game programmers can simply drag and drop each component as they which.
-
-* After the prefab stage is done, the next stage will be the create the puzzles on their individual screens with randomize difficulty levels. This will make it far easier to use the puzzles via the Unity tools sections. Designers and Programmers can simply click from the tool menu to create puzzle objects and difficulty. This will make the puzzles far less "mechanical" and require less manual modification and can be controlled through Unity editor.
+* The current door and switch system works, but it is not perfect.
+* Prefabs need to be modified for different doors and different switches
