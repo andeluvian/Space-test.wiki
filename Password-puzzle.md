@@ -2,19 +2,19 @@
 This is where I tell you all about the Password puzzle.
 
 ## Dependency
-A cryptographic puzzle is a self-contained game from the main game. That said it is not depending on any external components to work.
+A Password puzzle is a self-contained game from the main game. That said it is not depending on any external components to work.
 It can work on its own as a standalone game.
 
 ### Contents
 **Prefab status**: None
 
-**Development Status**: Experimental
+**Development Status**: Ready to be used
 
-* Cryptographic puzzle script
+* Password puzzle script
 * Puzzle script
 * Puzzle controller script
 * UI Canvas
-* Cryptographic puzzle game object
+* Password puzzle game object
 * Puzzle camera
 
 ### Requirements
@@ -33,9 +33,8 @@ To create your own puzzle follow these steps
 2. Add the following scripts puzzle, puzzle controller, intractable.
    1. Change the tag of the object to interactive objects
 3. Create a UI canvas to host the UI elements required for the puzzle.
-   1. Create as many Single letter Text blocks as there are letters in your cyphered word
-   1. For each of these letters create a single letter input field 
-   1. Create the entire alphabet using single letters in text fields.
+   1. Create a password answer to the riddle
+   1. Create two input fields for username and password input field 
    1. Attach a game object as a parent object to the canvases that will hold your scripts
    1. Change the tag of the object to interactive objects
 4. Add the puzzle object (parent) to the puzzle script and puzzle controller
@@ -45,9 +44,22 @@ To create your own puzzle follow these steps
 
 
 ### Screenshots
+* Password puzzle gameobject configuration
+
+![gmae](https://i.ibb.co/b5WbFhq/passwordpuzzle.png)
+
+* Ingame view of password puzzle
+
+![PW](https://i.ibb.co/yqW0gj8/pwlogin.png)
+
+* Puzzle hierarchy
+
+![hier](https://i.ibb.co/RHjJbkb/pwhierarchy.png)
 
 ### Future updates
 
-* The current game is not so user-friendly, in the future this puzzle will be created as a prefab and all components as well so the designer and game programmers can simply drag and drop each component as they which.
+* The current game is not so user-friendly, in the future this puzzle will be created as a prefab and all components as well so the developers can simply drag and drop each component as they which.
 
-* After the prefab stage is done, the next stage will be the create the puzzles on their individual screens with randomize difficulty levels. This will make it far easier to use the puzzles via the Unity tools sections. Designers and Programmers can simply click from the tool menu to create puzzle objects and difficulty. This will make the puzzles far less "mechanical" and require less manual modification and can be controlled through Unity editor.
+* Like all puzzles this should be created on its own scene and have the scene manager load on trigger and randomize answers to the puzzles.
+
+* Create clue objects that can be linked to the Keypad puzzle scene to load as clues in the main game.
