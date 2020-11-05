@@ -5,17 +5,21 @@ This is where I tell you all about the interaction system.
 A cryptographic puzzle is a self-contained game from the main game. That said it is not depending on any external components to work.
 It can work on its own as a standalone game.
 
+### How it works
+
+The interaction system uses the player camera to shoot a ray at a desired distance to check the property of the target object.
+Target objects are handled by tags and depending on the tag of the object the interaction system will allow the player to perform specific actions.
+Each component that is interactable will require a hitbox and a tag. If the player wants to perform specific tasks it needs a specific action script that performs the desired action. All interactions are handled by the interaction handler which is a simple interface that takes the commands from the player to the object or from a gameobject to another gameobject.
+
 ### Contents
 **Prefab status**: None
 
 **Development Status**: Ready to use
 
-* Cryptographic puzzle script
-* Puzzle script
-* Puzzle controller script
-* UI Canvas
-* Cryptographic puzzle game object
-* Puzzle camera
+* Interactables (gameobject to interact)
+* Interaction controller (player object)
+* Interaction handler
+* First person camera (player)
 
 ### Requirements
 To add this minigame to a game it will require:
@@ -29,25 +33,29 @@ To add this minigame to a game it will require:
 ### How to use
 To create your own puzzle follow these steps
 
-1. Create a game object in your game.
-2. Add the following scripts puzzle, puzzle controller, intractable.
-   1. Change the tag of the object to interactive objects
-3. Create a UI canvas to host the UI elements required for the puzzle.
-   1. Create as many Single letter Text blocks as there are letters in your cyphered word
-   1. For each of these letters create a single letter input field 
-   1. Create the entire alphabet using single letters in text fields.
-   1. Attach a game object as a parent object to the canvases that will hold your scripts
-   1. Change the tag of the object to interactive objects
-4. Add the puzzle object (parent) to the puzzle script and puzzle controller
-   1. Change the win mechanic and puzzle hierarchy
-   1. Modify checks of previous puzzle
-5. Deploy puzzle into the game world.
+1. Attach the interaction controller to the player and select the player camera for the script.
+2. Create a gameobject with a hitbox.
+   1. Attach the interactables script to the gameobject.
+   1. Change the gameobject tag to interactiveobject.
+3. Add a debug message to the Interactable message.
+4. Increase the number of objects with actions from 0 to 1
+   1. Drag and drop the gameobject into the field so that it is active.
+5. Start game and try to interact with the object using 'E' key.
+6. Console will print out the debug message.
 
 
 ### Screenshots
 
+* PlayerObject with camera added to the Controller script
+
+![Playerobject with controller script](https://i.ibb.co/WxkdBD8/playerobject.png)
+
+* Test object with Interactables script and interactiveobject tag created
+
+![TestObject](https://i.ibb.co/WkxZKDK/cubeobject.png)
+
 ### Future updates
 
-* The current game is not so user-friendly, in the future this puzzle will be created as a prefab and all components as well so the designer and game programmers can simply drag and drop each component as they which.
-
-* After the prefab stage is done, the next stage will be the create the puzzles on their individual screens with randomize difficulty levels. This will make it far easier to use the puzzles via the Unity tools sections. Designers and Programmers can simply click from the tool menu to create puzzle objects and difficulty. This will make the puzzles far less "mechanical" and require less manual modification and can be controlled through Unity editor.
+* The current interaction system is not user friendly and needs to be reconstructed so that player input keys can be assigned through an outside file.
+* The current system also needs to be redesigned so that each component has a clear purpose, at the moment the current system overlaps too much with other systems
+* The interaction handler should be split up or made it easier to use currently it has too much in one so it makes things too heavy.
