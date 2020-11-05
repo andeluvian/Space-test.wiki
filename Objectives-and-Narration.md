@@ -33,6 +33,5 @@ To create your own puzzle follow these steps
 
 ### Future updates
 
-* The current game is not so user-friendly, in the future this puzzle will be created as a prefab and all components as well so the designer and game programmers can simply drag and drop each component as they which.
-
-* After the prefab stage is done, the next stage will be the create the puzzles on their individual screens with randomize difficulty levels. This will make it far easier to use the puzzles via the Unity tools sections. Designers and Programmers can simply click from the tool menu to create puzzle objects and difficulty. This will make the puzzles far less "mechanical" and require less manual modification and can be controlled through Unity editor.
+* Create prefabs for objective and narrations
+* Currently this system works as intended but could always use improvements.
