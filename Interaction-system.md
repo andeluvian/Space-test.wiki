@@ -22,7 +22,6 @@ Each component that is interactable will require a hitbox and a tag. If the play
 * First person camera (player)
 
 ### Requirements
-To add this minigame to a game it will require:
 
 * A canvas to hold all the UI components of the game.
 * A camera to project the puzzle.
@@ -31,7 +30,7 @@ To add this minigame to a game it will require:
 * A game object to be used as a trigger
 
 ### How to use
-To create your own puzzle follow these steps
+To create your interactive object and to test it follow these steps
 
 1. Attach the interaction controller to the player and select the player camera for the script.
 2. Create a gameobject with a hitbox.
